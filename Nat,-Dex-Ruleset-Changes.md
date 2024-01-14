@@ -1,0 +1,11 @@
+[Read the official IronMON Rules first!!](ironmon.gg)
+
+- BST limit is 599 including legendaries, Huge/Pure Power BST limit is 420 inclusive. 600+ BST mons may be obtained only by means of evolution, except for 601+ BST legendaries. For example, a Cosmoem could evolve into a Mega Gallade, but not a Mewtwo. (The randomizer will prevent this from happening anyway)
+  - If playing Ultimate, the BST limit is 640 inclusive, and the Legendary evolution exception does not apply. Go ahead and acquire a legal Arceus by evolving a Vigoroth
+- You may have up to 9 sub-600 BST favourites, but because the Tracker only shows 3 you can use the Welcome Message to show the rest of them
+  - Example:
+  ![image](https://github.com/CyanSMP64/pokeemerald/assets/48017633/3a3b5234-dbb3-4fda-9114-a8d2db21be59)
+  <details> 
+  <summary>Full list of banned Pokémon in Kaizo</summary>
+   Venusaur-Mega, Charizard-Mega-X, Charizard-Mega-Y, Blastoise-Mega, Alakazam-Mega, Gengar-Mega, Pinsir-Mega, Gyarados-Mega, Aerodactyl-Mega, Dragonite, Mewtwo, Mewtwo-Mega-X, Mewtwo-Mega-Y, Mew, Ampharos-Mega, Steelix-Mega, Scizor-Mega, Heracross-Mega, Houndoom-Mega, Tyranitar, Tyranitar-Mega, Lugia, Ho-Oh, Celebi, Sceptile-Mega, Blaziken-Mega, Swampert-Mega, Gardevoir-Mega, Slaking, Aggron-Mega, Salamence, Salamence-Mega, Metagross, Metagross-Mega, Latias, Latias-Mega, Latios, Latios-Mega, Kyogre, Kyogre-Primal, Groudon, Groudon-Primal, Rayquaza, Rayquaza-Mega, Jirachi, Deoxys, Deoxys-Attack, Deoxys-Defense, Deoxys-Speed, Garchomp, Garchomp-Mega, Lucario-Mega, Gallade-Mega, Dialga, Dialga-Origin, Palkia, Palkia-Origin, Heatran, Regigigas, Giratina, Giratina-Origin, Manaphy, Darkrai, Shaymin, Shaymin-Sky, Arceus, Victini, Hydreigon, Reshiram, Zekrom, Landorus, Landorus-Therian, Kyurem, Kyurem-Black, Kyurem-White, Meloetta, Meloetta-Pirouette, Genesect, Greninja-Ash, Goodra, Goodra-Hisui, Xerneas, Yveltal, Zygarde, Zygarde-Complete, Diancie, Diancie-Mega, Hoopa, Hoopa-Unbound, Volcanion, Wishiwashi-School, Kommo-o, Solgaleo, Lunala, Necrozma, Necrozma-Dusk-Mane, Necrozma-Dawn-Wings, Necrozma-Ultra, Magearna, Marshadow, Zeraora, Melmetal, Dragapult, Zacian, Zacian-Crowned, Zamazenta, Zamazenta-Crowned, Eternatus, Zarude, Calyrex-Ice-Rider, Calyrex-Shadow-Rider, Palafin-Hero, Baxcalibur, Koraidon, Miraidon
+</details>
