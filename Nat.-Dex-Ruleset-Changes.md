@@ -4,8 +4,7 @@
   - If playing Standard/Ultimate, the BST limit is 640 inclusive, and the Legendary evolution exception does not apply. Go ahead and acquire a legal Arceus by evolving a Vigoroth
 - You may have up to 9 favourites up to 599 BST in Kaizo/Survival, or up to 640 BST in Standard/Ultimate. However, because the Tracker only shows 3 favourites, you may use the Welcome Message to show the rest of them.
   - Example:
-
-  ![image](https://github.com/CyanSMP64/pokeemerald/assets/48017633/3a3b5234-dbb3-4fda-9114-a8d2db21be59)
+   ![image](https://github.com/CyanSMP64/pokeemerald/assets/48017633/3a3b5234-dbb3-4fda-9114-a8d2db21be59)
   <details> 
   <summary>Full list of banned Pokémon in Kaizo</summary>
    Names in _italics_ are allowed in Standard/Ultimate.
